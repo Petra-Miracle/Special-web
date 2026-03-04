@@ -31,15 +31,6 @@ export const HeartLetterSection = forwardRef<HTMLElement>((_props, ref) => {
 
           {/* Signature */}
           <div className="pt-8 md:pt-16 flex flex-col items-center gap-4 md:gap-8">
-            <div className="flex gap-4">
-              {[...Array(3)].map((_, i) => (
-                <div
-                  key={i}
-                  className="w-2 h-2 rounded-full bg-[#C5A059]"
-                  style={{ opacity: 1 - i * 0.3 }}
-                />
-              ))}
-            </div>
             <span className="text-xl md:text-2xl lg:text-3xl font-black italic tracking-tighter text-[#FAF9F6]">
               Yours, Unconditionally.
             </span>

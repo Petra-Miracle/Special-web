@@ -20,7 +20,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     date: "Chapter One",
     label: "THE BEGINNING",
     icon: Star,
-    image: "https://images.unsplash.com/photo-1516589174184-c68d8e5368a2?auto=format&fit=crop&q=80&w=800",
+    image: "/img/Chapter%201.jpeg",
     accent: "#D2B48C"
   },
   {
@@ -30,7 +30,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     date: "Chapter Two",
     label: "THE JOURNEY",
     icon: Compass,
-    image: "https://images.unsplash.com/photo-1522673607200-1648832cee98?auto=format&fit=crop&q=80&w=800",
+    image: "/img/Chapter%202.jpeg",
     accent: "#C5A059"
   },
   {
@@ -40,7 +40,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     date: "Chapter Three",
     label: "THE PROMISE",
     icon: Heart,
-    image: "https://images.unsplash.com/photo-1518199266791-5375a0225d31?auto=format&fit=crop&q=80&w=800",
+    image: "/img/Chapter%203.jpeg",
     accent: "#4A3728"
   }
 ];

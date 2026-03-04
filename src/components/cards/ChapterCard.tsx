@@ -1,4 +1,4 @@
-import { Card as HeroUICard, Image } from "@heroui/react";
+import { Card as HeroUICard } from "@heroui/react";
 import type { StoryChapter } from '../../constants/storyData';
 
 interface ChapterCardProps {
@@ -36,10 +36,11 @@ export const ChapterCard = ({ chapter }: ChapterCardProps) => {
 
         {/* Image */}
         <div className="w-full aspect-4/3 rounded-3xl md:rounded-4xl overflow-hidden grayscale opacity-40 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300 shadow-xl">
-          <Image
+          <img
             src={chapter.image}
             alt={chapter.title}
             className="object-cover w-full h-full scale-110 group-hover:scale-100 transition-transform duration-300"
+            loading="lazy"
           />
         </div>
 
