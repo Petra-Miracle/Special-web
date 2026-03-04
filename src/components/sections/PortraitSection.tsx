@@ -52,7 +52,7 @@ export const PortraitSection = forwardRef<HTMLElement, PortraitSectionProps>(
             <img
               alt={imageAlt}
               className="object-cover w-full h-full scale-110 group-hover:scale-100 transition-transform duration-700 ease-out"
-              src="/img/Aniaa.jpeg"
+              src={imageSrc}
               loading="eager"
             />
 

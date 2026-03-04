@@ -13,5 +13,5 @@ export const CONFETTI_CONFIG = {
   particleCount: 80,
   spread: 120,
   origin: { y: 0.6 },
-  colors: [THEME_COLORS.accent, THEME_COLORS.primary, THEME_COLORS.background],
-} as const;
+  colors: [THEME_COLORS.accent, THEME_COLORS.primary, THEME_COLORS.background] as string[],
+};
