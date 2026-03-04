@@ -12,8 +12,8 @@ function App() {
         {!isOpened ? (
           <motion.div
             key="landing"
-            exit={{ opacity: 0, y: -10 }}
-            transition={{ duration: 0.4, ease: 'easeOut' }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.2 }}
             className="absolute inset-0 z-10"
           >
             <LandingPage onOpen={() => setIsOpened(true)} />
@@ -21,9 +21,9 @@ function App() {
         ) : (
           <motion.div
             key="content"
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, ease: 'easeOut' }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.2 }}
             className="relative z-0"
           >
             <BirthdayContent />

@@ -24,29 +24,22 @@ export default function BirthdayContent() {
             <HeroSection />
 
             {/* Main Content */}
-            <main className="relative z-20 max-w-7xl mx-auto px-8 space-y-[40vh] pb-64">
+            <main className="relative z-20 max-w-7xl mx-auto px-4 md:px-8 space-y-[20vh] md:space-y-[40vh] pb-32 md:pb-64">
                 {/* Portrait Section */}
-                <div ref={setRevealRef}>
-                    <PortraitSection 
-                        imageSrc="/img/Aniaa.jpeg" 
-                        imageAlt="Enia" 
-                    />
-                </div>
+                <PortraitSection 
+                    ref={setRevealRef}
+                    imageSrc="/img/Aniaa.jpeg" 
+                    imageAlt="Enia" 
+                />
 
                 {/* Chronicle Section */}
-                <div ref={setRevealRef}>
-                    <ChronicleSection />
-                </div>
+                <ChronicleSection ref={setRevealRef} />
 
                 {/* Heart Letter Section */}
-                <div ref={setRevealRef}>
-                    <HeartLetterSection />
-                </div>
+                <HeartLetterSection ref={setRevealRef} />
 
                 {/* Wish Vault Section */}
-                <div ref={setRevealRef}>
-                    <WishVaultSection />
-                </div>
+                <WishVaultSection ref={setRevealRef} />
             </main>
 
             {/* Footer */}

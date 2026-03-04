@@ -7,7 +7,7 @@ export const THEME_COLORS = {
   brown: '#D2B48C',
 } as const;
 
-export const BIRTHDAY_DATE = '11 / 02';
+export const BIRTHDAY_DATE = '14 / 02';
 
 export const CONFETTI_CONFIG = {
   particleCount: 80,
