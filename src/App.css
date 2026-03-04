@@ -1,0 +1,38 @@
+/* Edge-to-edge layout for the cinematic experience */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #FAF9F6;
+  color: #4A3728;
+}
+
+/* Custom Scrollbar for Luxury Feel (Cream/Chocolate Theme) */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF9F6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E8DCC4;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
+
+/* Base resets */
+* {
+  box-sizing: border-box;
+}
